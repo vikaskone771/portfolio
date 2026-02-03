@@ -1,0 +1,97 @@
+ /* styles.css */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+.homepage-background {
+    background: #1a1a1a url('photos/5651990.webp') no-repeat center center/cover;
+    background-position: center;
+    height: 100vh; /* Full viewport height */
+}
+
+ 
+ 
+ body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            background-color: #f4f4f4;
+        }
+
+    
+        .navbar .nav-link {
+            color: #fff;
+        }
+
+        .navbar .nav-link:hover {
+            color: #aaa;
+        }
+     
+
+        #home {
+           
+            color: white;
+            text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.5);
+            height: 100vh;
+            display: flex;
+            align-items: center;
+        }
+
+        #home h1 {
+            font-size: 4rem;
+        }
+
+        #about {
+            background-color: #fff;
+            color: #333;
+            padding: 60px 0;
+            
+            
+        }
+
+        /*.into {
+            padding-left: 100px;
+
+        }*/
+    
+
+        
+
+        #projects {
+            padding: 60px 0;
+            background-color: #f4f4f4;
+        }
+
+        #projects .card {
+            transition: transform 0.3s ease;
+        }
+
+        #projects .card:hover {
+            transform: scale(1.05);
+        }
+
+        footer {
+            background-color: #343a40;
+            color: white;
+            padding: 20px 0;
+        }
+
+        .back-to-top {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            padding: 10px 15px;
+            font-size: 18px;
+            background-color: #333;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            display: none;
+            cursor: pointer;
+        }
+
+        .back-to-top:hover {
+            background-color: #555;
+        }
+   
